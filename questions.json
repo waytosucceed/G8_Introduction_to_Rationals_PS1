@@ -1,0 +1,335 @@
+{
+  "heading": "G8_Introduction To Rationals",
+  "topics": [
+    {
+      "heading": "Introduction To Rationals",
+      "questions": [
+  
+  {
+    "questionNo": 1,
+    "question": ["Which of the following is a rational number?"],
+    "options": [
+      { "text": "–8" },
+      { "fraction": { "whole": "", "numerator": 5, "denominator": 11 } },
+      { "text": "320" },
+      { "text": "All of these" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 2,
+    "question": ["Write the rational number shown below. <br> <img width = '45%' src = './assests/images/question/2.png'  >"],
+    "options": [
+      { "fraction": { "whole": "","numerator": 36, "denominator": 5 } },
+      { "fraction": { "whole": "","numerator": 41, "denominator": 1 } },
+      { "fraction": {"whole": "", "numerator": 8, "denominator": 5 } },
+      { "fraction": { "whole": "","numerator": 41, "denominator": 5 } }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": ["Which of the following represents ",{ "fraction": {"whole": "-3", "numerator": "5", "denominator": "6" } } ,"?"],
+    "options": [
+      { "image": "./assests/images/option/3.png" },
+       { "image": "./assests/images/option/4.png" }, 
+       { "image": "./assests/images/option/5.png" }, 
+       { "image": "./assests/images/option/6.png" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "The interval from 0 to 1 is divided into 3 equal parts on the number line.<br>We obtain two points between 0 and 1 at these division marks.<br> <img width = '45%' src = './assests/images/question/7.png'  ><br>Write the rational numbers obtained at these points.<br>",
+      { "fraction": { "whole": "", "numerator": "______", "denominator": "______" } },
+      ",",
+      { "fraction": { "whole": "", "numerator": "______", "denominator": "______" } }
+    ],
+    "input": ["", "", "", ""],
+    "unorderedFractions": true,
+    "answer": ["1", "3", "2", "3"]
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "The interval from 1 to 4 is divided into 6 equal parts on the number line.<br>We obtain five points between 1 and 4 at these division marks.<br> <img width = '45%' src = './assests/images/question/12.png'  ><br>Write the rational numbers obtained at these points.<br>",
+      { "fraction": { "whole": "", "numerator": "______", "denominator": "______" } },
+      ",",
+      "______",
+      ",",
+      { "fraction": { "whole": "", "numerator": "______", "denominator": "______" } },
+      ",",
+      "______",
+      ",",
+      { "fraction": { "whole": "", "numerator": "______", "denominator": "______" } }
+    ],
+    "input": ["", "", "", "", "", "", "", ""],
+    "unorderedFractions": true,
+    "answer": ["3", "2", "2", "5", "2", "3", "7", "2"]
+  },
+  {
+    "questionNo": 6,
+    "question": ["Divide the interval from 1 to 3 into 4 equal parts.<br> <img width = '45%' src ='./assests/images/question/9.png'><br>Write the rational numbers represented  by the parts.<br> ",
+    { "fraction": {"whole": "", "numerator": "______", "denominator": "______" } },",",
+     "______"," ,",
+      { "fraction": {"whole": "", "numerator": "______", "denominator": "______" } }],
+    "input": ["", "", "","",""],
+    "unorderedFractions": true,
+    "answer": ["3","2","2","5","2"]
+    
+  },
+  {
+    "questionNo": 7,
+    "question": ["Divide the interval from 2 to 5 into 6 equal parts.<br> <img width = '400px' src ='./assests/images/question/10.png'><br>Write the rational numbers represented  by the parts.<br> ",
+    { "fraction": {"whole": "", "numerator": "______", "denominator": "______" } },",",
+     "______",",",
+      { "fraction": {"whole": "", "numerator": "______", "denominator": "______" } },",",
+     "______",",",
+      { "fraction": {"whole": "", "numerator": "______", "denominator": "______" } }],
+    "input": ["", "", "","","","","",""],
+    "unorderedFractions": true,
+    "answer": ["5","2","3","7","2","4","9","2"]
+    
+  },
+  {
+    "questionNo": 8,
+    "question": ["Fill in missing numbers to complete the string of equivalent rational numbers <br>" ,{ "fraction": {"whole": "", "numerator": "5", "denominator": "6" } },"=",
+      { "fraction": {"whole": "", "numerator": "______", "denominator": "12" } },"=",
+      { "fraction": {"whole": "", "numerator": 15, "denominator": "______" } }],
+    "input": ["", ""],
+    "answer": ["10", "18"]
+  },
+  {
+    "questionNo": 9,
+    "question": ["Fill in missing numbers to complete the string of equivalent rational numbers <br>",{ "fraction": {"whole": "", "numerator": "3", "denominator": "7" } },"=",
+      { "fraction": {"whole": "", "numerator": "9", "denominator": "______" } }],
+    "input": [""],
+    "answer": ["21"]
+  },
+  {
+    "questionNo": 8,
+    "question": ["Rewrite",{ "fraction": {"whole": "", "numerator": "11", "denominator": "4" } }, " with numerator 44."],
+    "options": [
+      { "fraction": { "whole": "","numerator": 16, "denominator": 44 } },
+      { "fraction": { "whole": "","numerator": 44, "denominator": 4 } },
+      { "fraction": { "whole": "","numerator": 4, "denominator": 44 } },
+      { "fraction": { "whole": "","numerator": 44, "denominator": 16 } }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "question": ["Rewrite",{ "fraction": {"whole": "", "numerator": "9", "denominator": "8" } }, " with denominator 56."],
+    "options": [
+      { "fraction": { "whole": "","numerator": 63, "denominator": 56 } },
+      { "fraction": { "whole": "","numerator": 56, "denominator": 63 } },
+      { "fraction": { "whole": "","numerator": 9, "denominator": 56 } },
+      { "fraction": { "whole": "","numerator": 8, "denominator": 56 } }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": ["Find the missing value to make the equation true <br>",{ "fraction": {"whole": "", "numerator": "4", "denominator": "9" } },"=",
+      { "fraction": {"whole": "", "numerator": "______", "denominator": "27" } }],
+    "input": [""],
+    "answer": ["12"]
+  },
+  {
+    "questionNo": 12,
+    "question": ["Find the missing value to make the equation true <br>",{ "fraction": {"whole": "", "numerator": "______", "denominator": "16" } },"=",
+      { "fraction": {"whole": "", "numerator": "5", "denominator": "8" } }],
+    "input": [""],
+    "answer": ["10"]
+  },
+  {
+    "questionNo": 13,
+    "question": ["State the missing numerators <br>",{ "fraction": {"whole": "", "numerator": "2", "denominator": "9" } },"=",
+      { "fraction": {"whole": "", "numerator": "______", "denominator": "18" } },"=",{ "fraction": {"whole": "", "numerator": "______", "denominator": "27" } }],
+    "input": ["", ""],
+    "answer": ["4", "6"]
+  },
+  {
+    "questionNo": 14,
+    "question": ["State the missing numerators <br>" ,{ "fraction": {"whole": "", "numerator": "3", "denominator": "11" } },"=",
+      { "fraction": {"whole": "", "numerator": "______", "denominator": "22" } },"=",
+      { "fraction": {"whole": "", "numerator": "______", "denominator": "33" } }],
+    "input": ["", ""],
+    "answer": ["6", "9"]
+  },
+  {
+    "questionNo": 15,
+    "question": ["State the missing numerators <br>" ,{ "fraction": {"whole": "", "numerator": "7", "denominator": "12" } },"=",
+      { "fraction": {"whole": "", "numerator": "______", "denominator": "24" } },"=",
+      { "fraction": {"whole": "", "numerator": "______", "denominator": "60" } }],
+    "input": ["", ""],
+    "answer": ["14", "35"]
+  },
+  {
+    "questionNo": 16,
+    "question": ["State the missing numerators <br>" ,{ "fraction": {"whole": "", "numerator": "4", "denominator": "7" } },"=",
+      { "fraction": {"whole": "", "numerator": "______", "denominator": "14" } },"=",
+      { "fraction": {"whole": "", "numerator": "______", "denominator": "21" } }],
+    "input": ["", ""],
+    "answer": ["8", "12"]
+  },
+  {
+    "questionNo": 17,
+    "question": ["State the missing numerators <br>" ,{ "fraction": {"whole": "", "numerator": "5", "denominator": "8" } },"=",
+      { "fraction": {"whole": "", "numerator": "______", "denominator": "16" } },"=",
+      { "fraction": {"whole": "", "numerator": "______", "denominator": "40" } }],
+    "input": ["", ""],
+    "answer": ["10", "25"]
+  },
+  {
+    "questionNo": 18,
+    "question": ["Write the rational number ", { "fraction": {"whole": "", "numerator": "32", "denominator": "48" } } ,"in simplest form.<br> ",{ "fraction": {"whole": "", "numerator": "______", "denominator": "______" } }],
+    "input": ["", ""],
+    "answer": ["2","3"
+    ]
+  },
+  {
+    "questionNo": 19,
+    "question": ["Write the rational number " ,{ "fraction": {"whole": "", "numerator": "54", "denominator": "90" } }, " in standard form.<br> " ,{ "fraction": {"whole": "", "numerator": "______", "denominator": "______" } }],
+    "input": ["", ""],
+    "answer": ["3","5"
+    ]
+  },
+  {
+    "questionNo": 20,
+    "question": ["The rational numbers ", { "fraction": {"whole": "", "numerator": "18", "denominator": "24" } } ," and ", { "fraction": {"whole": "", "numerator": "3", "denominator": "4" } } ," are equivalent."],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 21,
+    "question": [{ "fraction": {"whole": "", "numerator": "-9", "denominator": "15" } }, " is in its simplest form."],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+  "questionNo": 22,
+  "question": [
+    "Which of the following sets contains only rational numbers equivalent to ",
+    { "fraction": { "whole": "", "numerator": "9", "denominator": "10" } },
+    "?"
+  ],
+  "options": [
+    {
+      "textParts": [
+        { "fraction": { "whole": "", "numerator": "18", "denominator": "20" } },
+        ", ",
+        { "fraction": { "whole": "", "numerator": "27", "denominator": "30" } },
+        ", ",
+        { "fraction": { "whole": "", "numerator": "45", "denominator": "50" } }
+      ]
+    },
+    {
+      "textParts": [
+        { "fraction": { "whole": "", "numerator": "18", "denominator": "20" } },
+        ", ",
+        { "fraction": { "whole": "", "numerator": "24", "denominator": "30" } },
+        ", ",
+        { "fraction": { "whole": "", "numerator": "45", "denominator": "50" } }
+      ]
+    },
+    {
+      "textParts": [
+        { "fraction": { "whole": "", "numerator": "9", "denominator": "20" } },
+        ", ",
+        { "fraction": { "whole": "", "numerator": "27", "denominator": "30" } },
+        ", ",
+        { "fraction": { "whole": "", "numerator": "45", "denominator": "50" } }
+      ]
+    },
+    {
+      "textParts": [
+        { "fraction": { "whole": "", "numerator": "18", "denominator": "20" } },
+        ", ",
+        { "fraction": { "whole": "", "numerator": "27", "denominator": "40" } },
+        ", ",
+        { "fraction": { "whole": "", "numerator": "45", "denominator": "50" } }
+      ]
+    }
+  ],
+  "answer": 0
+},
+  {
+  "questionNo": 23,
+  "question": [
+    "Which of the following sets contains only rational numbers equivalent to ",
+    { "fraction": { "whole": "", "numerator": "4", "denominator": "5" } },
+    "?"
+  ],
+  "options": [
+    {
+      "textParts": [
+        { "fraction": { "whole": "", "numerator": "8", "denominator": "10" } },
+        ", ",
+        { "fraction": { "whole": "", "numerator": "12", "denominator": "15" } },
+        ", ",
+        { "fraction": { "whole": "", "numerator": "20", "denominator": "25" } }
+      ]
+    },
+    {
+      "textParts": [
+        { "fraction": { "whole": "", "numerator": "8", "denominator": "10" } },
+        ", ",
+        { "fraction": { "whole": "", "numerator": "16", "denominator": "25" } },
+        ", ",
+        { "fraction": { "whole": "", "numerator": "20", "denominator": "25" } }
+      ]
+    },
+    {
+      "textParts": [
+        { "fraction": { "whole": "", "numerator": "4", "denominator": "10" } },
+        ", ",
+        { "fraction": { "whole": "", "numerator": "12", "denominator": "15" } },
+        ", ",
+        { "fraction": { "whole": "", "numerator": "20", "denominator": "25" } }
+      ]
+    },
+    {
+      "textParts": [
+        { "fraction": { "whole": "", "numerator": "8", "denominator": "10" } },
+        ", ",
+        { "fraction": { "whole": "", "numerator": "12", "denominator": "20" } },
+        ", ",
+        { "fraction": { "whole": "", "numerator": "20", "denominator": "25" } }
+      ]
+    }
+  ],
+  "answer": 0
+},
+  {
+    "questionNo": 24,
+    "question": ["If x > 0 and y < 0, then ", { "fraction": { "whole": "", "numerator": "x", "denominator": "y" } }, " is:"],
+    "options": [
+      { "text": "Positive" },
+      { "text": "Negative" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 25,
+    "question": ["If x < 0 and y > 0, then ",{ "fraction": { "whole": "", "numerator": "-x", "denominator": "y" } } ," is:"],
+    "options": [
+      { "text": "Positive" },
+      { "text": "Negative" }
+    ],
+    "answer": 0
+  }
+]
+
+
+
+    }
+  ]
+}
